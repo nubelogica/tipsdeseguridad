@@ -1,0 +1,59 @@
+Recuerda utilizar lo siguiente al navegar por Internet:
+
+
+
+Software antivirus actualizado
+
+
+
+Un cortafuegos en modo seguro
+
+
+
+Una VPN de última generación
+
+
+
+Servicios de DNS seguros (Cloudflare, Quad9, Comodo, Cisco); idealmente utilizando DNS sobre HTTPS o DNS sobre TLS
+
+
+
+Mantén tu sistema actualizado
+
+
+
+Utiliza un router con antivirus integrado (Wi-Fi 6 o 7), controles parentales y QoS para la gestión del ancho de banda
+
+
+
+Utilice Google Chrome, Firefox, Edge o Norton Private Browser; no utilices valiente
+
+
+
+Utilice extensiones de seguridad para el navegador, como Malwarebytes, Symantec, Bitdefender, Windows Defender o Emsisoft
+
+
+
+¿No tienes para comprar una suite de seguridad formidable?, te digo que tienes que hacer para igualar su efectividad
+
+Instrucciones
+
++Instala comodo free firewall y activa todos sus escudos, el módulo de firewall tiene que estar en modo seguro
+
++Actualiza Windows Defender, activa la protección frente a ransomware y exploit
+
++Usa una vpn de próxima generación ---> https://bit.ly/4pGC1qe
+
+en la url solicita tu archivo "vpn.conf" con límite de velocidad, ip raw, dns seguros y kill switch "GRATIS y SEGURO"
+
++Ver tutorial---> https://bit.ly/4fsvv1q
+
++Descarga un cliente wiregurd como wiresock o wireguard (Ambos recomendados)
+
++Usa extensiones de seguridad en el navegador como, bitdefender, malwarebytes, symantec, avast, windows defender, emsisoft
+
++Escanea tu equipo (móvil, escritorio), contra malware
+
++Evita usar unidades extraíbles en el trabajo porque es fácil que se propaguen gusanos
+
++En el wifi, actualiza tu router a wifi 6 o 7 con funciones de antivirus, como asus, tplink, watchguard o fortiAP
